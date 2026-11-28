@@ -1,0 +1,53 @@
+[
+    {
+        "ref_id": "ALS-CAR-20261122-2682",
+        "timestamp": "2026-11-22 16:18:54",
+        "source_section": "Careers Page — Job Openings",
+        "source_button": "Apply Now [Heavy Commercial Vehicle Driver]",
+        "name": "Pratik Koli (Verified Applicant)",
+        "phone": "+91 98200 12345",
+        "email": "kolipratik679@gmail.com",
+        "job_role": "Heavy Commercial Vehicle (HCV) Driver",
+        "experience": "5 – 8 Years",
+        "preferred_location": "JNPT / Nhava Sheva Hub",
+        "driving_license": "MH43-2018-0098762 (Heavy Commercial + Hazardous Goods Badge)",
+        "resume_file": "Pratik_Koli_Heavy_Driver_Resume.pdf",
+        "experience_summary": "7 years experience driving 14-wheel multi-axle trailers on Nhava Sheva to Gujarat &amp; Bengaluru industrial corridors with 100% safety record.",
+        "client_ip": "127.0.0.1",
+        "status": "New"
+    },
+    {
+        "ref_id": "ALS-CAR-20261123-3857",
+        "timestamp": "2026-11-23 10:43:05",
+        "source_section": "Test Career Section",
+        "source_button": "Apply for HCV Driver",
+        "name": "Rahul Driver Test",
+        "phone": "+91 98200 11223",
+        "email": "kolipratik679@gmail.com",
+        "job_role": "Heavy Commercial Vehicle (HCV) Driver",
+        "experience": "3 – 5 Years",
+        "preferred_location": "JNPT / Nhava Sheva Hub",
+        "driving_license": "MH-06-2019-123456",
+        "resume_file": "test_resume.pdf",
+        "experience_summary": "Experienced HCV container trailer driver with 5 years experience across Nhava Sheva corridor.",
+        "client_ip": "::1",
+        "status": "New"
+    },
+    {
+        "ref_id": "ALS-CAR-20261123-5382",
+        "timestamp": "2026-11-23 10:45:18",
+        "source_section": "Contact Page",
+        "source_button": "Direct Navigation",
+        "name": "test",
+        "phone": "7777777777",
+        "email": "test@gmail.com",
+        "job_role": "Port &amp; CFS Logistics Officer",
+        "experience": "3 – 5 Years",
+        "preferred_location": "Navi Mumbai / CBD Belapur (Head Office)",
+        "driving_license": "",
+        "resume_file": "images.jpg",
+        "experience_summary": "test",
+        "client_ip": "::1",
+        "status": "New"
+    }
+]

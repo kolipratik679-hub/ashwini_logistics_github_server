@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password_hash": "$2y$10$X3H/rMgHH22GJ5IJKe8M2ucClGakJf8WVAeVDgsE0JZC6V/.SD/Vu",
+        "name": "Super Admin",
+        "email": "info@ashwinilogistics.in",
+        "last_login": "2026-11-25 11:44:36"
+    }
+]

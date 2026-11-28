@@ -1,0 +1,168 @@
+[
+    {
+        "ref_id": "ALS-ROA-20261120-9549",
+        "timestamp": "2026-11-20 14:31:16",
+        "client_ip": "127.0.0.1",
+        "name": "Amit Sharma",
+        "company": "Tata Steel Logistics Div",
+        "email": "amit.sharma@example.com",
+        "phone": "+91 98765 43210",
+        "service": "Road Transport \/ Logistics",
+        "service_details": {
+            "Origin": "Jamshedpur",
+            "Destination": "Navi Mumbai",
+            "Cargo": "Steel Coils",
+            "Approx Weight": "32 MT",
+            "Load Volume": "N\/A",
+            "Dispatch Date": "N\/A",
+            "Frequency": "N\/A"
+        },
+        "message": "Need 4 dedicated 32 MT multi-axle trailers weekly starting next Monday."
+    },
+    {
+        "ref_id": "ALS-WAR-20261122-7214",
+        "timestamp": "2026-11-22 14:42:30",
+        "client_ip": "::1",
+        "name": "bluetorn",
+        "company": "Bluetorn Technologies",
+        "email": "bluetorn03@gmail.com",
+        "phone": "+917788996549",
+        "service": "Warehousing",
+        "service_details": {
+            "Preferred Location": "gdsgf",
+            "Cargo Stored": "sfdsadfsa",
+            "Storage Quantity": "gdsfgsdf",
+            "Duration": "gsfdgds",
+            "Handling Needs": "gfsg"
+        },
+        "message": "gfsgf"
+    },
+    {
+        "ref_id": "ALS-ROA-20261122-5140",
+        "timestamp": "2026-11-22 15:46:14",
+        "client_ip": "127.0.0.1",
+        "name": "Pratik Koli (Lead Verification)",
+        "company": "Koli Global Logistics Pvt Ltd",
+        "email": "kolipratik679@gmail.com",
+        "phone": "+91 98200 98765",
+        "service": "Road Transport \/ Logistics",
+        "service_details": {
+            "Origin": "JNPT Nhava Sheva (Maharashtra)",
+            "Destination": "Bengaluru Whitefield Industrial Park",
+            "Cargo": "FMCG &amp; Industrial Electronics",
+            "Approx Weight": "28 MT",
+            "Load Volume": "2 x 32ft MXL Closed Container",
+            "Dispatch Date": "2026-11-25",
+            "Frequency": "Daily route"
+        },
+        "message": "Need 2 dedicated 32ft multi-axle closed container vehicles daily for port-to-warehouse linehaul movement. Please provide best contract rates and transit SLA."
+    },
+    {
+        "ref_id": "ALS-WAR-20261122-9039",
+        "timestamp": "2026-11-22 15:55:02",
+        "client_ip": "::1",
+        "name": "bluetorn",
+        "company": "Bluetorn Technologies",
+        "email": "bluetorn03@gmail.com",
+        "phone": "+917788996549",
+        "service": "Warehousing",
+        "service_details": {
+            "Preferred Location": "gdsgf",
+            "Cargo Stored": "sfdsadfsa",
+            "Storage Quantity": "gdsfgsdf",
+            "Duration": "gsfdgds",
+            "Handling Needs": "gfsg"
+        },
+        "message": "fdsfdsagf"
+    },
+    {
+        "ref_id": "ALS-TAN-20261122-8983",
+        "timestamp": "2026-11-22 15:56:06",
+        "client_ip": "::1",
+        "name": "bluetorn",
+        "company": "Bluetorn Technologies",
+        "email": "bluetorn03@gmail.com",
+        "phone": "+917788996549",
+        "service": "Tanker Transport",
+        "service_details": [],
+        "message": "ssfgs"
+    },
+    {
+        "ref_id": "ALS-REQ-TAN-20261123-2324",
+        "timestamp": "2026-11-23 10:21:32",
+        "source_section": "Contact Page",
+        "source_button": "Direct Navigation",
+        "client_ip": "::1",
+        "name": "test",
+        "company": "test",
+        "email": "test@gmail.com",
+        "phone": "7777777777",
+        "service": "Tanker Transport",
+        "service_details": [],
+        "message": "test"
+    },
+    {
+        "ref_id": "ALS-REQ-ROA-20261123-1613",
+        "timestamp": "2026-11-23 10:42:30",
+        "source_section": "Test Contact Page Section",
+        "source_button": "Send your enquiry",
+        "client_ip": "::1",
+        "name": "Pratik Koli Test",
+        "company": "Logistics Partner Corp",
+        "email": "kolipratik679@gmail.com",
+        "phone": "+91 98200 98200",
+        "service": "Road Transport \/ Logistics",
+        "service_details": {
+            "Origin": "N\/A",
+            "Destination": "N\/A",
+            "Cargo": "N\/A",
+            "Approx Weight": "N\/A",
+            "Load Volume": "N\/A",
+            "Dispatch Date": "N\/A",
+            "Frequency": "N\/A"
+        },
+        "message": "Testing fast submit and success screen."
+    },
+    {
+        "ref_id": "ALS-REQ-TAN-20261123-8908",
+        "timestamp": "2026-11-23 10:45:49",
+        "source_section": "Contact Page",
+        "source_button": "Direct Navigation",
+        "client_ip": "::1",
+        "name": "test",
+        "company": "test",
+        "email": "test@gmail.com",
+        "phone": "7777777777",
+        "service": "Tanker Transport",
+        "service_details": [],
+        "message": "gffxgz"
+    },
+    {
+        "ref_id": "ALS-REQ-TAN-20261123-7360",
+        "timestamp": "2026-11-23 10:56:26",
+        "source_section": "Contact Page",
+        "source_button": "Direct Navigation",
+        "client_ip": "::1",
+        "name": "test",
+        "company": "test",
+        "email": "test@gmail.com",
+        "phone": "7777777777",
+        "service": "Tanker Transport",
+        "service_details": [],
+        "message": "gfdz"
+    },
+    {
+        "ref_id": "ALS-REQ-TAN-20261123-9634",
+        "timestamp": "2026-11-23 10:57:56",
+        "source_section": "Contact Page",
+        "source_button": "Direct Navigation",
+        "client_ip": "::1",
+        "name": "test",
+        "company": "test",
+        "email": "test@gmail.com",
+        "phone": "7777777777",
+        "service": "Tanker Transport",
+        "service_details": [],
+        "message": "fADZS"
+    }
+]
